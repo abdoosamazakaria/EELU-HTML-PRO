@@ -1,0 +1,24 @@
+/* ===== صفحة الرجالي ===== */
+.tips {
+  margin: 0px 40px 40px 40px;
+  background-color: #242220;
+  border-radius: 20px;
+}
+
+.tips h2,
+.tips h3 {
+  color: #ffffff;
+}
+
+.tips .card {
+  background-color: #242220;
+  border-color: #48443f;
+}
+
+.tips .card h3 {
+  color: #9b7a45;
+}
+
+.tips .card p {
+  color: #e6e0d8;
+}

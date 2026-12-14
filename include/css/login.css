@@ -1,0 +1,12 @@
+/* ===== صفحة تسجيل الدخول ===== */
+.login-side {
+  padding-right: 30px;
+}
+
+.login-side h2 {
+  font-size: 30px;
+}
+
+.login-side .send {
+  width: 100%;
+}

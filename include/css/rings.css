@@ -1,0 +1,11 @@
+/* ===== صفحة الخواتم ===== */
+.sizes {
+  margin: 0px 40px 40px 40px;
+  background-color: #f7f3ed;
+  border-radius: 20px;
+}
+
+.size-table {
+  background-color: #ffffff;
+  border-radius: 16px;
+}

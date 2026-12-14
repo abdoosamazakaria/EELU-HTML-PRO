@@ -1,0 +1,28 @@
+/* ===== صفحة حقيبة التسوق ===== */
+.cart-items {
+  padding-left: 30px;
+}
+
+.cart-table img {
+  border: 1px solid #e3ddd4;
+  border-radius: 10px;
+}
+
+.summary h2 {
+  font-size: 28px;
+}
+
+.sum-table td {
+  padding: 10px 0px;
+  border-bottom: 1px solid #e3ddd4;
+}
+
+.sum-table .total td {
+  color: #9b7a45;
+  font-size: 18px;
+  border-bottom: none;
+}
+
+.summary .send {
+  width: 100%;
+}

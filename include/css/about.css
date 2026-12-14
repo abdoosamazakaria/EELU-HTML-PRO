@@ -1,0 +1,56 @@
+/* ===== صفحة من نحن ===== */
+.about-text {
+  padding-left: 40px;
+}
+
+/* شريط الأرقام */
+.numbers {
+  margin: 0px 40px;
+  padding: 30px;
+  background-color: #242220;
+  border-radius: 20px;
+}
+
+.numbers big {
+  color: #9b7a45;
+  font-family: Cormorant, Georgia, serif;
+  font-size: 44px;
+  font-weight: bold;
+}
+
+.numbers p {
+  margin: 0px;
+  color: #e6e0d8;
+}
+
+/* الفيديو والصوت */
+.media {
+  background-color: #f7f3ed;
+}
+
+video {
+  border-radius: 16px;
+  background-color: #242220;
+}
+
+.audio-box {
+  padding-right: 30px;
+}
+
+/* الجزء الإنجليزي */
+.english {
+  margin: 40px;
+  border: 1px solid #e3ddd4;
+  border-radius: 20px;
+  font-family: Manrope, Arial, sans-serif;
+}
+
+.english h2 {
+  font-family: Cormorant, Georgia, serif;
+  font-weight: bold;
+}
+
+.english ul {
+  list-style-type: circle;
+  margin-bottom: 25px;
+}

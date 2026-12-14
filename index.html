@@ -1,350 +1,265 @@
-<!doctype html>
-<html lang="ar" dir="rtl">
+<!DOCTYPE html>
+<html dir="rtl">
   <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="أوريل للمجوهرات الراقية — خواتم ذهبية وتصميمات عصرية صُنعت لتبقى."
-    />
-    <meta name="theme-color" content="#242220" />
-    <title>أوريل — مجوهرات راقية</title>
-    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="أوريل للمجوهرات الراقية - خواتم ذهبية وتصميمات عصرية صنعت لتبقى." />
+    <meta name="keywords" content="مجوهرات, خواتم, ذهب, دبل, أوريل" />
+    <meta name="author" content="فريق أوريل" />
+    <title>أوريل - مجوهرات راقية</title>
     <link rel="stylesheet" href="include/css/style.css" />
   </head>
   <body>
-    <a class="skip-link" href="#main-content">انتقل إلى المحتوى</a>
+    <!-- شريط الإعلان -->
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
 
-    <div class="announcement">
-      <p>شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
-    </div>
-
-    <header class="site-header">
-      <div class="header-shell">
-        <details class="mobile-menu">
-          <summary aria-label="فتح القائمة"><span></span><span></span></summary>
-          <nav aria-label="قائمة الموبايل">
-            <a href="#new-arrivals">وصل حديثًا</a>
-            <a href="#collections">المجموعات</a>
-            <a href="#story">قصتنا</a>
-            <a href="#contact">تواصل معنا</a>
-          </nav>
-        </details>
-
-        <nav class="primary-nav" aria-label="القائمة الرئيسية">
-          <a href="#new-arrivals">وصل حديثًا</a>
-          <a href="#collections">المجموعات</a>
-          <a href="#story">قصتنا</a>
-        </nav>
-
-        <a class="brand" href="#" aria-label="الصفحة الرئيسية لأوريل">
-          <span>AURELLE</span>
-          <small>مجوهرات راقية</small>
-        </a>
-
-        <div class="header-actions">
-          <a class="icon-link search-link" href="#search" aria-label="بحث">
-            <img src="assets/icons/search.svg" alt="" />
-          </a>
-          <a class="icon-link account-link" href="#account" aria-label="حسابي">
-            <img src="assets/icons/account.svg" alt="" />
-          </a>
-          <a class="icon-link" href="#bag" aria-label="حقيبة التسوق، فارغة">
-            <img src="assets/icons/bag.svg" alt="" /><span>٠</span>
-          </a>
-        </div>
-      </div>
+    <!-- الهيدر والقائمة -->
+    <header id="top">
+      <table width="100%">
+        <tr>
+          <td width="42%">
+            <nav>
+              <ul class="menu">
+                <li><a class="current" href="index.html">الرئيسية</a></li>
+                <li><a href="pages/rings.html">خواتم</a></li>
+                <li><a href="pages/bands.html">دبل</a></li>
+                <li><a href="pages/men.html">رجالي</a></li>
+                <li><a href="pages/about.html">من نحن</a></li>
+                <li><a href="pages/contact.html">اتصل بنا</a></li>
+              </ul>
+            </nav>
+          </td>
+          <td width="16%" align="center">
+            <a class="brand" href="index.html">AURELLE</a>
+            <br />
+            <small class="brand-sub">مجوهرات راقية</small>
+          </td>
+          <td width="42%" align="left">
+            <a class="icon" href="pages/login.html" title="تسجيل الدخول"><img src="assets/icons/account.svg" alt="تسجيل الدخول" width="20" height="20" /></a>
+            <a class="icon" href="pages/cart.html" title="حقيبة التسوق"><img src="assets/icons/bag.svg" alt="حقيبة التسوق" width="20" height="20" /></a>
+          </td>
+        </tr>
+      </table>
     </header>
 
-    <main id="main-content">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-copy">
-          <p class="eyebrow">مجوهرات راقية لكل يوم</p>
-          <h1 id="hero-title">مجوهرات صُممت<br />خصيصًا لكِ.</h1>
-          <p class="hero-lead">
-            ذهب بتفاصيل مميزة وأحجار لامعة وتصميمات تدوم، لتحكي كل قطعة حكايتك
-            الخاصة.
-          </p>
-          <div class="hero-actions">
-            <a class="button button-dark" href="#new-arrivals"
-              >اكتشفي المجموعة</a
-            >
-            <a class="text-link" href="#story">
-              اعرفي المزيد عن حرفيتنا
-              <img src="assets/icons/arrow-right.svg" alt="" />
+    <!-- الجزء الرئيسي Hero -->
+    <section class="hero">
+      <table width="100%">
+        <tr>
+          <td width="50%" class="hero-text">
+            <p class="eyebrow">مجوهرات راقية لكل يوم</p>
+            <h1>مجوهرات صُممت<br />خصيصًا لكِ.</h1>
+            <p class="lead">
+              ذهب بتفاصيل مميزة وأحجار لامعة وتصميمات تدوم،
+              لتحكي كل قطعة حكايتك الخاصة.
+            </p>
+            <a class="button" href="#new-arrivals">اكتشفي المجموعة</a>
+            &nbsp;&nbsp;
+            <a class="button button-light" href="pages/about.html">اعرفي المزيد</a>
+          </td>
+          <td width="50%">
+            <img class="photo" src="assets/images/products/dual-stone/02.jpg" alt="خاتم ذهبي جريء بحجر أزرق" title="خاتم الحجرين الجريء" />
+            <p class="caption">
+              <b>خاتم الحجرين الجريء</b> - ذهب أصفر عيار ١٨
+              <br />
+              <strong class="price">٦٥٬٩٠٠ ج.م</strong>
+            </p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- خدمات المتجر -->
+    <section class="services">
+      <table width="100%">
+        <tr>
+          <td width="25%" align="center">
+            <img src="assets/icons/gem.svg" alt="خامات" width="28" height="28" />
+            <h3>خامات استثنائية</h3>
+            <p>ذهب وأحجار مختارة بعناية</p>
+          </td>
+          <td width="25%" align="center">
+            <img src="assets/icons/delivery.svg" alt="توصيل" width="28" height="28" />
+            <h3>توصيل مجاني</h3>
+            <p>للطلبات المؤهلة داخل مصر</p>
+          </td>
+          <td width="25%" align="center">
+            <img src="assets/icons/refresh.svg" alt="إرجاع" width="28" height="28" />
+            <h3>إرجاع سهل</h3>
+            <p>خلال ١٤ يومًا</p>
+          </td>
+          <td width="25%" align="center">
+            <img src="assets/icons/shield.svg" alt="ضمان" width="28" height="28" />
+            <h3>عناية تدوم</h3>
+            <p>خدمة ما بعد البيع</p>
+          </td>
+        </tr>
+      </table>
+    </section>
+
+    <!-- المجموعات -->
+    <section class="section" id="collections">
+      <p class="eyebrow">لكل ذوق مجموعة</p>
+      <h2>اكتشفي مجموعاتنا</h2>
+      <p class="intro">اختاري القطعة الأقرب إلى ذوقك، من التصاميم البسيطة إلى القطع الجريئة.</p>
+
+      <table width="100%" class="grid">
+        <tr>
+          <td width="33%" class="card">
+            <a href="pages/rings.html">
+              <img class="photo" src="assets/images/products/radiant-inlay/02.jpg" alt="خاتم ذهبي لافت بتفاصيل بارزة" />
             </a>
-          </div>
-        </div>
-
-        <div class="hero-visual">
-          <img
-            src="assets/images/products/dual-stone/02.jpg"
-            alt="خاتم ذهبي جريء بحجر أزرق"
-            width="2048"
-            height="2048"
-            fetchpriority="high"
-          />
-          <div class="hero-caption">
-            <p>خاتم الحجرين الجريء<br /><small>ذهب أصفر عيار ١٨</small></p>
-            <strong>٦٥٬٩٠٠ ج.م</strong>
-          </div>
-        </div>
-      </section>
-
-      <section class="service-strip" aria-label="خدمات التسوق">
-        <article>
-          <img src="assets/icons/gem.svg" alt="" />
-          <div>
-            <strong>خامات استثنائية</strong>
-            <span>ذهب وأحجار مختارة بعناية</span>
-          </div>
-        </article>
-        <article>
-          <img src="assets/icons/delivery.svg" alt="" />
-          <div>
-            <strong>توصيل مجاني</strong>
-            <span>للطلبات المؤهلة داخل مصر</span>
-          </div>
-        </article>
-        <article>
-          <img src="assets/icons/refresh.svg" alt="" />
-          <div>
-            <strong>إرجاع سهل</strong>
-            <span>خلال ١٤ يومًا</span>
-          </div>
-        </article>
-        <article>
-          <img src="assets/icons/shield.svg" alt="" />
-          <div>
-            <strong>عناية تدوم</strong>
-            <span>خدمة ما بعد البيع</span>
-          </div>
-        </article>
-      </section>
-
-      <section
-        class="collections section"
-        id="collections"
-        aria-labelledby="collections-title"
-      >
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">لكل ذوق مجموعة</p>
-            <h2 id="collections-title">اكتشفي مجموعاتنا</h2>
-          </div>
-          <p>اختاري القطعة الأقرب إلى ذوقك، من التصاميم البسيطة إلى القطع الجريئة.</p>
-        </div>
-
-        <div class="collection-grid">
-          <a class="collection-card collection-card-large" href="#new-arrivals">
-            <img
-              src="assets/images/products/radiant-inlay/02.jpg"
-              alt="خاتم ذهبي لافت بتفاصيل بارزة"
-              loading="lazy"
-            />
-            <span class="collection-label">
-              <strong>خواتم لافتة</strong>
-              <small>تصميمات جريئة ومميزة</small>
-            </span>
-          </a>
-
-          <a class="collection-card" href="#new-arrivals">
-            <img
-              src="assets/images/products/pentagon-band/02.jpg"
-              alt="دبلة ذهبية هندسية"
-              loading="lazy"
-            />
-            <span class="collection-label">
-              <strong>ذهب لكل يوم</strong>
-              <small>قطع بسيطة وسهلة التنسيق</small>
-            </span>
-          </a>
-
-          <a class="collection-card" href="#new-arrivals">
-            <img
-              src="assets/images/products/cuban-link/02.jpg"
-              alt="خاتم ذهبي بتصميم عصري"
-              loading="lazy"
-            />
-            <span class="collection-label">
-              <strong>كلاسيكيات عصرية</strong>
-              <small>أناقة لا تتأثر بالوقت</small>
-            </span>
-          </a>
-        </div>
-      </section>
-
-      <section
-        class="products section"
-        id="new-arrivals"
-        aria-labelledby="products-title"
-      >
-        <div class="section-heading products-heading">
-          <div>
-            <p class="eyebrow">وصل حديثًا</p>
-            <h2 id="products-title">أحدث التصميمات</h2>
-          </div>
-          <a class="text-link" href="#all-products">
-            مشاهدة كل القطع
-            <img src="assets/icons/arrow-right.svg" alt="" />
-          </a>
-        </div>
-
-        <div class="product-grid">
-          <article class="product-card">
-            <a class="product-image" href="#product">
-              <span class="tag">جديد</span>
-              <img
-                src="assets/images/products/polished-bubble/01.jpg"
-                alt="خاتم الفقاعات المصقول"
-                loading="lazy"
-              />
-              <span class="quick-add">إضافة سريعة <b>+</b></span>
+            <h3>خواتم</h3>
+            <p>من القطع اليومية للتصاميم الجريئة</p>
+          </td>
+          <td width="33%" class="card">
+            <a href="pages/bands.html">
+              <img class="photo" src="assets/images/products/pentagon-band/02.jpg" alt="دبلة ذهبية هندسية" />
             </a>
-            <div class="product-info">
-              <div>
-                <h3>خاتم الفقاعات المصقول</h3>
-                <p>ذهب أصفر عيار ١٨</p>
-              </div>
-              <strong>٢٨٬٤٥٠ ج.م</strong>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <a class="product-image" href="#product">
-              <span class="tag">جديد</span>
-              <img
-                src="assets/images/products/faceted-open/01.jpg"
-                alt="خاتم هندسي مفتوح"
-                loading="lazy"
-              />
-              <span class="quick-add">إضافة سريعة <b>+</b></span>
+            <h3>دبل</h3>
+            <p>للخطوبة والزواج مع حفر مجاني</p>
+          </td>
+          <td width="34%" class="card">
+            <a href="pages/men.html">
+              <img class="photo" src="assets/images/products/double-axe/01.jpg" alt="خاتم رجالي ذهبي" />
             </a>
-            <div class="product-info">
-              <div>
-                <h3>الخاتم الهندسي المفتوح</h3>
-                <p>ذهب أصفر عيار ١٨</p>
-              </div>
-              <strong>٢٣٬١٥٠ ج.م</strong>
-            </div>
-          </article>
+            <h3>رجالي</h3>
+            <p>تصميمات قوية بتفاصيل جريئة</p>
+          </td>
+        </tr>
+      </table>
+    </section>
 
-          <article class="product-card">
-            <a class="product-image" href="#product">
-              <img
-                src="assets/images/products/king-lion/01.jpg"
-                alt="خاتم الأسد الملكي للرجال"
-                loading="lazy"
-              />
-              <span class="quick-add">إضافة سريعة <b>+</b></span>
-            </a>
-            <div class="product-info">
-              <div>
-                <h3>خاتم الأسد الملكي</h3>
-                <p>ذهب عيار ١٨ ومينا سوداء</p>
-              </div>
-              <strong>٦٣٬٤٠٠ ج.م</strong>
-            </div>
-          </article>
+    <!-- أحدث المنتجات -->
+    <section class="section products" id="new-arrivals">
+      <p class="eyebrow">وصل حديثًا</p>
+      <h2>أحدث التصميمات</h2>
+      <p class="intro">قطع جديدة من ورشة أوريل، كلها من الذهب عيار ١٨.</p>
 
-          <article class="product-card">
-            <a class="product-image" href="#product">
-              <img
-                src="assets/images/products/flat-gourmet/01.jpg"
-                alt="دبلة جورميه ذهبية"
-                loading="lazy"
-              />
-              <span class="quick-add">إضافة سريعة <b>+</b></span>
-            </a>
-            <div class="product-info">
-              <div>
-                <h3>دبلة جورميه المسطحة</h3>
-                <p>ذهب وردي عيار ١٨</p>
-              </div>
-              <strong>٢٦٬٢٠٠ ج.م</strong>
-            </div>
-          </article>
-        </div>
-      </section>
+      <table width="100%" class="grid">
+        <tr>
+          <td width="25%" class="card">
+            <b class="tag">جديد</b>
+            <a href="pages/product.html"><img class="photo" src="assets/images/products/polished-bubble/01.jpg" alt="خاتم الفقاعات المصقول" /></a>
+            <h3>خاتم الفقاعات المصقول</h3>
+            <p>ذهب أصفر عيار ١٨</p>
+            <strong class="price">٢٨٬٤٥٠ ج.م</strong>
+            <br />
+            <a class="button button-small" href="pages/cart.html">أضيفي للحقيبة +</a>
+          </td>
+          <td width="25%" class="card">
+            <b class="tag">جديد</b>
+            <a href="pages/product.html"><img class="photo" src="assets/images/products/faceted-open/01.jpg" alt="خاتم هندسي مفتوح" /></a>
+            <h3>الخاتم الهندسي المفتوح</h3>
+            <p>ذهب أصفر عيار ١٨</p>
+            <strong class="price">٢٣٬١٥٠ ج.م</strong>
+            <br />
+            <a class="button button-small" href="pages/cart.html">أضيفي للحقيبة +</a>
+          </td>
+          <td width="25%" class="card">
+            <b class="tag tag-empty">&nbsp;</b>
+            <a href="pages/product.html"><img class="photo" src="assets/images/products/king-lion/01.jpg" alt="خاتم الأسد الملكي للرجال" /></a>
+            <h3>خاتم الأسد الملكي</h3>
+            <p>ذهب عيار ١٨ ومينا سوداء</p>
+            <strong class="price">٦٣٬٤٠٠ ج.م</strong>
+            <br />
+            <a class="button button-small" href="pages/cart.html">أضيفي للحقيبة +</a>
+          </td>
+          <td width="25%" class="card">
+            <b class="tag tag-empty">&nbsp;</b>
+            <a href="pages/product.html"><img class="photo" src="assets/images/products/flat-gourmet/01.jpg" alt="دبلة جورميه ذهبية" /></a>
+            <h3>دبلة جورميه المسطحة</h3>
+            <p>ذهب وردي عيار ١٨</p>
+            <strong class="price">٢٦٬٢٠٠ ج.م</strong>
+            <br />
+            <a class="button button-small" href="pages/cart.html">أضيفي للحقيبة +</a>
+          </td>
+        </tr>
+      </table>
+    </section>
 
-      <section class="story" id="story" aria-labelledby="story-title">
-        <div class="story-image">
-          <img
-            src="assets/images/products/huge-twist/02.jpg"
-            alt="تفاصيل خاتم ذهبي ملتف"
-            loading="lazy"
-          />
-        </div>
-        <div class="story-copy">
-          <p class="eyebrow">فلسفة أوريل</p>
-          <h2 id="story-title">صُنعت لتُرتدى كل يوم.</h2>
-          <p>
-            تبدأ كل قطعة من إيماننا بأن الفخامة الحقيقية يجب أن تكون شخصية.
-            نوازن بين التصميم المميز والحرفية المتقنة لنصنع مجوهرات تصبح جزءًا
-            من حكايتك.
-          </p>
-          <a class="button button-outline" href="#contact">اكتشفي قصتنا</a>
-        </div>
-      </section>
+    <!-- حكاية البراند -->
+    <section class="story" id="story">
+      <table width="100%">
+        <tr>
+          <td width="50%">
+            <img class="photo" src="assets/images/products/huge-twist/02.jpg" alt="تفاصيل خاتم ذهبي ملتف" />
+          </td>
+          <td width="50%" class="story-text">
+            <p class="eyebrow">فلسفة أوريل</p>
+            <h2>صُنعت لتُرتدى كل يوم.</h2>
+            <p>
+              تبدأ كل قطعة من إيماننا بأن الفخامة الحقيقية يجب أن تكون شخصية.
+              نوازن بين التصميم المميز والحرفية المتقنة لنصنع مجوهرات تصبح جزءًا
+              من حكايتك.
+            </p>
+            <blockquote>
+              <p>"القطعة الجميلة هي اللي بتفضل معاكي سنين، مش موسم واحد."</p>
+            </blockquote>
+            <ul class="checks">
+              <li>ذهب عيار ١٨ مدموغ</li>
+              <li>تصميم وتنفيذ يدوي</li>
+              <li>شهادة ضمان مع كل قطعة</li>
+            </ul>
+            <a class="button button-light" href="pages/about.html">اكتشفي قصتنا</a>
+          </td>
+        </tr>
+      </table>
+    </section>
 
-      <section
-        class="newsletter"
-        id="contact"
-        aria-labelledby="newsletter-title"
-      >
-        <div>
-          <p class="eyebrow">ابقَي على تواصل</p>
-          <h2 id="newsletter-title">انضمي إلى قائمتنا</h2>
-        </div>
-        <div>
-          <p>
-            كوني أول من يكتشف أحدث القطع والعروض الخاصة وحكاياتنا من داخل ورشة
-            التصميم.
-          </p>
-          <form action="#" method="get">
-            <label class="sr-only" for="email">البريد الإلكتروني</label>
-            <input
-              id="email"
-              name="email"
-              type="email"
-              placeholder="بريدك الإلكتروني"
-              autocomplete="email"
-            />
-            <button type="submit" aria-label="الاشتراك">
-              <img src="assets/icons/arrow-right.svg" alt="" />
-            </button>
-          </form>
-          <small>يمكنك إلغاء الاشتراك في أي وقت.</small>
-        </div>
-      </section>
-    </main>
+    <!-- الاشتراك بالبريد -->
+    <section class="section newsletter" id="contact">
+      <center>
+        <p class="eyebrow">ابقَي على تواصل</p>
+        <h2>انضمي إلى قائمتنا</h2>
+        <p class="intro">
+          كوني أول من يكتشف أحدث القطع والعروض الخاصة وحكاياتنا من داخل ورشة التصميم.
+        </p>
+        <form action="#" method="get">
+          البريد الإلكتروني &nbsp;
+          <input type="text" name="email" value="" size="35" />
+          <input class="send" type="submit" value="اشتراك" />
+        </form>
+        <p><small>يمكنك إلغاء الاشتراك في أي وقت.</small></p>
+      </center>
+    </section>
 
-    <footer class="site-footer">
-      <div class="footer-brand">
-        <a class="brand brand-light" href="#">
-          <span>AURELLE</span><small>مجوهرات راقية</small>
-        </a>
-        <p>مجوهرات عصرية صُنعت بعناية.</p>
-      </div>
-
-      <div class="footer-links">
-        <div>
-          <h3>روابط سريعة</h3>
-          <a href="#new-arrivals">وصل حديثًا</a>
-          <a href="#collections">المجموعات</a>
-          <a href="#story">قصتنا</a>
-          <a href="#contact">تواصلي معنا</a>
-          <a href="#delivery">الشحن والإرجاع</a>
-        </div>
-        <div>
-          <h3>زورينا</h3>
-          <p>مجمع الكليات (سوتر)<br />الخميس من ١ لـ٢ مساءً</p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>© ٢٠٢٦ أوريل. جميع الحقوق محفوظة.</p>
-      </div>
+    <!-- الفوتر -->
+    <footer>
+      <table width="100%">
+        <tr>
+          <td width="34%">
+            <a class="brand" href="index.html">AURELLE</a>
+            <p>مجوهرات عصرية صُنعت بعناية.</p>
+          </td>
+          <td width="22%">
+            <h3>تسوقي</h3>
+            <ul class="footer-links">
+              <li><a href="pages/rings.html">خواتم</a></li>
+              <li><a href="pages/bands.html">دبل</a></li>
+              <li><a href="pages/men.html">رجالي</a></li>
+              <li><a href="pages/cart.html">حقيبة التسوق</a></li>
+            </ul>
+          </td>
+          <td width="22%">
+            <h3>حسابي</h3>
+            <ul class="footer-links">
+              <li><a href="pages/login.html">تسجيل الدخول</a></li>
+              <li><a href="pages/register.html">حساب جديد</a></li>
+              <li><a href="pages/about.html">من نحن</a></li>
+              <li><a href="pages/contact.html">اتصل بنا</a></li>
+            </ul>
+          </td>
+          <td width="22%">
+            <h3>زورينا</h3>
+            <address>
+              مجمع الكليات (سوتر)<br />
+              الخميس من ١ لـ٢ مساءً
+            </address>
+          </td>
+        </tr>
+      </table>
+      <hr />
+      <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
   </body>
 </html>

@@ -1,0 +1,54 @@
+/* ===== صفحة تفاصيل المنتج ===== */
+.gallery {
+  padding-left: 30px;
+}
+
+.thumb {
+  margin: 10px 0px 0px 8px;
+  border: 2px solid #e3ddd4;
+  border-radius: 10px;
+}
+
+.thumb:hover {
+  border-color: #9b7a45;
+}
+
+.details h1 {
+  font-size: 40px;
+  margin: 10px 0px;
+}
+
+.big-price {
+  color: #9b7a45;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.big-price s {
+  color: #4c4945;
+  font-size: 16px;
+  font-weight: normal;
+}
+
+.details dl {
+  padding: 10px 20px;
+  background-color: #f7f3ed;
+  border-radius: 12px;
+}
+
+.details dt {
+  font-weight: bold;
+}
+
+.details dd {
+  margin: 0px 0px 8px 0px;
+  color: #4c4945;
+}
+
+.details form td {
+  padding: 0px 0px 0px 10px;
+}
+
+.related {
+  background-color: #f7f3ed;
+}

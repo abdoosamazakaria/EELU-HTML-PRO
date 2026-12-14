@@ -1,0 +1,18 @@
+/* ===== صفحة الدبل ===== */
+.engrave {
+  margin: 0px 40px 40px 40px;
+  background-color: #f7f3ed;
+  border-radius: 20px;
+}
+
+.engrave-text {
+  padding-left: 40px;
+}
+
+.engrave ol {
+  list-style-type: decimal;
+}
+
+.engrave li {
+  padding: 5px 0px;
+}

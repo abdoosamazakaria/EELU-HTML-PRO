@@ -1,0 +1,40 @@
+/* ===== صفحة اتصل بنا ===== */
+.contact-info {
+  padding-left: 20px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+  font-size: 30px;
+}
+
+.contact-form td {
+  padding: 0px 8px 8px 8px;
+}
+
+dt {
+  margin-top: 12px;
+  color: #9b7a45;
+  font-weight: bold;
+}
+
+dd {
+  margin: 4px 0px 0px 0px;
+}
+
+address {
+  font-style: normal;
+}
+
+/* الأسئلة الشائعة */
+.faq {
+  margin: 0px 40px 40px 40px;
+  background-color: #f7f3ed;
+  border-radius: 20px;
+}
+
+.faq dd {
+  padding: 8px 14px;
+  background-color: #ffffff;
+  border-radius: 10px;
+}

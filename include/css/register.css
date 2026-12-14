@@ -1,0 +1,21 @@
+/* ===== صفحة تسجيل حساب جديد ===== */
+.register-form {
+  padding-left: 30px;
+}
+
+.register-form h2,
+.perks h2 {
+  font-size: 30px;
+}
+
+.form-table td {
+  padding: 0px 8px 8px 8px;
+}
+
+.perks ol {
+  margin-bottom: 25px;
+}
+
+.perks li {
+  padding: 5px 0px;
+}
