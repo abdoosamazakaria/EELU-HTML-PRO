@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="../include/css/rings.css" />
   </head>
   <body>
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <header id="top">
       <table width="100%">
@@ -145,7 +145,13 @@
     <section class="section sizes" id="sizes">
       <p class="eyebrow">اختاري مقاسك</p>
       <h2>جدول مقاسات الخواتم</h2>
-      <p>قيسي محيط صباعك بخيط أو شريط قياس، وقارني الرقم بالجدول.</p>
+      <p>قيسي محيط صباعك بخيط أو شريط قياس، وقارني الرقم بالجدول، أو اكتبيه هنا ونقولك مقاسك.</p>
+      <form name="sizeForm" action="#sizes" method="get" onsubmit="return findSize()">
+        محيط الصباع (مم) &nbsp;
+        <input class="size-field" type="text" name="mm" value="" size="6" maxlength="4" />
+        <input class="send" type="submit" value="اعرفي مقاسك" />
+      </form>
+      <p><b id="size"></b></p>
       <table width="100%" class="size-table line-table" cellspacing="0">
         <tr>
           <th>المقاس</th>
@@ -197,5 +203,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="../include/js/script.js"></script>
   </body>
 </html>

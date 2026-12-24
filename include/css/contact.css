@@ -38,3 +38,8 @@ address {
   background-color: #ffffff;
   border-radius: 10px;
 }
+
+/* خانة الرسالة بنفس عرض خانة الموضوع */
+.contact-form textarea.field {
+  width: 91%;
+}

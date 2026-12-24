@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="../include/css/cart.css" />
   </head>
   <body>
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <header id="top">
       <table width="100%">
@@ -51,51 +51,70 @@
       <table width="100%">
         <tr>
           <td width="68%" class="cart-items">
+            <form name="qtyForm">
             <table width="100%" class="cart-table line-table" cellspacing="0">
               <tr>
                 <th colspan="2">المنتج</th>
                 <th>السعر</th>
                 <th>الكمية</th>
-                <th>الإجمالي</th>
               </tr>
               <tr>
                 <td width="90"><img src="../assets/images/products/polished-bubble/01.jpg" alt="خاتم الفقاعات المصقول" width="80" height="80" /></td>
                 <td>
                   <b>خاتم الفقاعات المصقول</b><br />
-                  <small>المقاس: ١٠</small>
+                  <small>المقاس: 10</small>
                 </td>
-                <td>٢٨٬٤٥٠ ج.م</td>
-                <td>١</td>
-                <td><b>٢٨٬٤٥٠ ج.م</b></td>
+                <td>28450 ج.م</td>
+                <td>
+                  <select name="q1" size="1">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                  </select>
+                </td>
               </tr>
               <tr>
                 <td><img src="../assets/images/products/pentagon-band/01.jpg" alt="الدبلة الخماسية" width="80" height="80" /></td>
                 <td>
                   <b>الدبلة الخماسية</b><br />
-                  <small>المقاس: ١٢</small>
+                  <small>المقاس: 12</small>
                 </td>
-                <td>٢١٬٩٠٠ ج.م</td>
-                <td>١</td>
-                <td><b>٢١٬٩٠٠ ج.م</b></td>
+                <td>21900 ج.م</td>
+                <td>
+                  <select name="q2" size="1">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                  </select>
+                </td>
               </tr>
             </table>
+            </form>
             <p>
               <a class="button button-light" href="rings.html">متابعة التسوق</a>
+              &nbsp;
+              <button class="print-button" type="button" onclick="window.print()">اطبعي الطلب</button>
             </p>
           </td>
           <td width="32%" class="summary">
             <article class="box">
               <h2>ملخص الطلب</h2>
               <table width="100%" class="sum-table" cellspacing="0">
-                <tr><td>المجموع</td><td align="left">٥٠٬٣٥٠ ج.م</td></tr>
+                <tr><td>المجموع</td><td align="left" id="sum">50350 ج.م</td></tr>
                 <tr><td>الشحن</td><td align="left">مجاني</td></tr>
-                <tr><td>خصم أول طلب</td><td align="left">- ٥٬٠٣٥ ج.م</td></tr>
-                <tr class="total"><td><b>الإجمالي</b></td><td align="left"><b>٤٥٬٣١٥ ج.م</b></td></tr>
+                <tr><td>الخصم</td><td align="left" id="discount">0 ج.م</td></tr>
+                <tr class="total"><td><b>الإجمالي</b></td><td align="left"><b id="total">50350 ج.م</b></td></tr>
               </table>
 
-              <form action="login.html" method="get">
+              <form name="cartForm" action="login.html" method="get">
                 <p class="form-label">كود الخصم</p>
                 <input class="field" type="text" name="code" value="" size="15" />
+                <br /><br />
+                <input class="button-code" type="button" value="احسبي الإجمالي" onclick="calcTotal()" />
                 <p class="form-label">طريقة الدفع</p>
                 <input type="radio" name="pay" value="cash" checked /> كاش عند الاستلام
                 <br />
@@ -146,5 +165,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="../include/js/script.js"></script>
   </body>
 </html>

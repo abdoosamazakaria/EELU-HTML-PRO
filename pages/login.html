@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="../include/css/login.css" />
   </head>
   <body>
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <header id="top">
       <table width="100%">
@@ -58,7 +58,7 @@
               <h2>تسجيل الدخول</h2>
               <p class="note">اكتبي بريدك الإلكتروني وكلمة المرور.</p>
 
-              <form action="../index.html" method="get">
+              <form name="loginForm" action="../index.html" method="post" onsubmit="return validateLogin()">
                 <p class="form-label">البريد الإلكتروني</p>
                 <input class="field" type="text" name="email" value="" />
 
@@ -120,5 +120,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="../include/js/script.js"></script>
   </body>
 </html>

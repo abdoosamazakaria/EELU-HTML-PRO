@@ -10,3 +10,7 @@
 .login-side .send {
   width: 100%;
 }
+
+.login-side .field {
+  width: 93%;
+}

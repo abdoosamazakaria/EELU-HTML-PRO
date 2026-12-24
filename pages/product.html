@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="../include/css/product.css" />
   </head>
   <body>
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <header id="top">
       <table width="100%">
@@ -48,10 +48,11 @@
       <table width="100%">
         <tr>
           <td width="50%" class="gallery">
-            <img class="photo" src="../assets/images/products/dual-stone/02.jpg" alt="خاتم الحجرين الجريء في اليد" />
-            <br />
-            <img class="thumb" src="../assets/images/products/dual-stone/01.jpg" alt="خاتم الحجرين الجريء من الأمام" width="110" height="110" />
-            <img class="thumb" src="../assets/images/products/dual-stone/02.jpg" alt="خاتم الحجرين الجريء في اليد" width="110" height="110" />
+            <div id="photo">
+              <img class="photo" src="../assets/images/products/dual-stone/02.jpg" alt="خاتم الحجرين الجريء في اليد" />
+            </div>
+            <button class="thumb-button" type="button" onclick="showPhoto1()"><img class="thumb" src="../assets/images/products/dual-stone/01.jpg" alt="خاتم الحجرين الجريء من الأمام" width="110" height="110" /></button>
+            <button class="thumb-button" type="button" onclick="showPhoto2()"><img class="thumb" src="../assets/images/products/dual-stone/02.jpg" alt="خاتم الحجرين الجريء في اليد" width="110" height="110" /></button>
           </td>
           <td width="50%" class="details">
             <b class="tag">جديد</b>
@@ -71,7 +72,7 @@
               <dd>١٢ جرام</dd>
             </dl>
 
-            <form action="cart.html" method="get">
+            <form name="productForm" action="cart.html" method="get">
               <table width="100%">
                 <tr>
                   <td width="50%">
@@ -85,7 +86,13 @@
                   </td>
                   <td width="50%">
                     <p class="form-label">الكمية</p>
-                    <input class="field" type="text" name="qty" value="1" size="3" maxlength="2" />
+                    <select class="field" name="qty" size="1">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                    </select>
                   </td>
                 </tr>
               </table>
@@ -184,5 +191,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="../include/js/script.js"></script>
   </body>
 </html>

@@ -20,17 +20,19 @@ HTML/
 │   └── cart.html           حقيبة التسوق
 │
 ├── include/
-│   └── css/
-│       ├── style.css       التنسيق المشترك (الهيدر، الفوتر، الأزرار، الكروت، الفورم) + الرئيسية
-│       ├── login.css       ولكل صفحة ملف بنفس اسمها...
-│       ├── register.css
-│       ├── contact.css
-│       ├── about.css
-│       ├── rings.css
-│       ├── bands.css
-│       ├── men.css
-│       ├── product.css
-│       └── cart.css
+│   ├── css/
+│   │   ├── style.css       التنسيق المشترك (الهيدر، الفوتر، الأزرار، الكروت، الفورم) + الرئيسية
+│   │   ├── login.css       ولكل صفحة ملف بنفس اسمها...
+│   │   ├── register.css
+│   │   ├── contact.css
+│   │   ├── about.css
+│   │   ├── rings.css
+│   │   ├── bands.css
+│   │   ├── men.css
+│   │   ├── product.css
+│   │   └── cart.css
+│   └── js/
+│       └── script.js       ملف الجافا سكربت الوحيد لكل الصفحات
 │
 └── assets/
     ├── fonts/              الخطوط
@@ -203,6 +205,33 @@ assets/images/products/gold-ring/
 - متستخدمش `flex` أو `grid` أو `@media` أو `position: absolute` أو `transform` أو المتغيرات `var()` لأنها مش في المحاضرات.
 - متغيرش أسماء الـClasses المشتركة بدون تنسيق مع الفريق.
 
+## ملف الجافا سكربت
+
+كل الجافا في ملف واحد `include/js/script.js`، ومربوط في آخر كل صفحة قبل `</body>`:
+
+```html
+<script src="../include/js/script.js"></script>
+```
+
+في `index.html` المسار من غير `../`. لازم يفضل في آخر الصفحة، عشان العناصر اللي بيكتب فيها تكون اتحملت قبله.
+
+| الـ Function | الصفحة | بتعمل إيه | من المحاضرة |
+|---|---|---|---|
+| (أول الملف) | كل الصفحات | اليوم والتحية في شريط الإعلان | `Date` و`switch` و`if` |
+| `validateNewsletter()` | الرئيسية | تتأكد من البريد | Form Validation |
+| `validateLogin()` | تسجيل الدخول | تتأكد من الخانات وتنقل للرئيسية | `window.location` |
+| `validateRegister()` | حساب جديد | تتأكد من الخانات وتطابق كلمة المرور | Form Validation |
+| `validateContact()` | اتصل بنا | تتأكد من الاسم والرسالة | Form Validation |
+| `findSize()` | خواتم | تطلع المقاس من محيط الصباع | `if` و`innerHTML` |
+| `showPhoto1()` و`showPhoto2()` | تفاصيل منتج | تغير الصورة الكبيرة | `onclick` و`innerHTML` |
+| `calcTotal()` | الحقيبة | تحسب الإجمالي وخصم كود `FIRST10` | العمليات الحسابية و`if` |
+
+زرار "اطبعي الطلب" بيستخدم `window.print()` على طول.
+
+لو هتضيف فورم جديد: اديله `name`، و`onsubmit="return اسم_الفانكشن()"`.
+
+الموقع من غير سيرفر، فالفورم بيتأكد من البيانات بس، ومش بيبعتها أو يحفظها في أي مكان. والحقيبة فيها قطعتين ثابتين كمثال.
+
 ## دليل الكلاسات الموحدة
 
 الكلاسات دي متعرّفة في `style.css`، وأي صفحة بتربط `style.css` تقدر تستخدمها على طول من غير ما تكتب CSS جديد.
@@ -282,6 +311,10 @@ assets/images/products/gold-ring/
 | `new-arrivals` | قسم أحدث التصميمات في الرئيسية | زرار "اكتشفي المجموعة" |
 | `story` | قسم الحكاية في الرئيسية | `index.html#story` |
 | `contact` | قسم الاشتراك في الرئيسية | `index.html#contact` |
+| `today` | شريط الإعلان في كل الصفحات | أول ملف `script.js` |
+| `size` | تحت حساب المقاس في `rings.html` | `findSize()` |
+| `photo` | الصورة الكبيرة في `product.html` | `showPhoto1()` و`showPhoto2()` |
+| `sum` `discount` `total` | ملخص الطلب في `cart.html` | `calcTotal()` |
 | `sizes` | جدول المقاسات في `rings.html` | لينك "جدول المقاسات" في `product.html`: `rings.html#sizes` |
 
 ### مثال: كارت منتج كامل

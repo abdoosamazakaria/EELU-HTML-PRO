@@ -26,3 +26,28 @@
 .summary .send {
   width: 100%;
 }
+
+/* اختيار الكمية */
+.cart-table select {
+  padding: 6px 12px;
+  background-color: #ffffff;
+  border: 1px solid #e3ddd4;
+  border-radius: 12px;
+}
+
+/* حساب الإجمالي والطباعة */
+.button-code,
+.print-button {
+  padding: 10px 20px;
+  font-family: "Noto Kufi", Manrope, Tahoma, Arial, sans-serif;
+  font-size: 14px;
+  background-color: #ffffff;
+  border: 1px solid #242220;
+  border-radius: 25px;
+}
+
+.button-code:hover,
+.print-button:hover {
+  background-color: #f7f3ed;
+  border-color: #9b7a45;
+}

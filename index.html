@@ -10,7 +10,7 @@
   </head>
   <body>
     <!-- شريط الإعلان -->
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <!-- الهيدر والقائمة -->
     <header id="top">
@@ -214,7 +214,7 @@
         <p class="intro">
           كوني أول من يكتشف أحدث القطع والعروض الخاصة وحكاياتنا من داخل ورشة التصميم.
         </p>
-        <form action="#" method="get">
+        <form name="newsletterForm" action="#" method="get" onsubmit="return validateNewsletter()">
           البريد الإلكتروني &nbsp;
           <input type="text" name="email" value="" size="35" />
           <input class="send" type="submit" value="اشتراك" />
@@ -261,5 +261,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="include/js/script.js"></script>
   </body>
 </html>

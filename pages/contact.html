@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="../include/css/contact.css" />
   </head>
   <body>
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <header id="top">
       <table width="100%">
@@ -88,7 +88,7 @@
           <td width="62%" class="contact-form">
             <article class="box">
               <h2>ابعتيلنا رسالة</h2>
-              <form action="contact.html" method="post">
+              <form name="contactForm" action="contact.html" method="post" onsubmit="return validateContact()">
                 <table width="100%">
                   <tr>
                     <td width="50%">
@@ -186,5 +186,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="../include/js/script.js"></script>
   </body>
 </html>

@@ -52,3 +52,10 @@
 .related {
   background-color: #f7f3ed;
 }
+
+/* الصور الصغيرة أزرار بتغير الصورة الكبيرة */
+.thumb-button {
+  padding: 0px;
+  background-color: #ffffff;
+  border: none;
+}

@@ -10,7 +10,7 @@
     <link rel="stylesheet" href="../include/css/register.css" />
   </head>
   <body>
-    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه</p>
+    <p class="announcement">شحن مجاني داخل مصر للطلبات التي تزيد عن ٣٠٬٠٠٠ جنيه<b id="today"></b></p>
 
     <header id="top">
       <table width="100%">
@@ -53,7 +53,7 @@
           <td width="62%" class="register-form">
             <article class="box">
               <h2>بياناتك</h2>
-              <form action="login.html" method="post">
+              <form name="registerForm" action="login.html" method="post" onsubmit="return validateRegister()">
                 <table width="100%" class="form-table">
                   <tr>
                     <td width="50%">
@@ -107,7 +107,7 @@
                       <p>
                         <input type="checkbox" name="news" value="yes" checked /> ابعتولي أحدث القطع والعروض على البريد
                         <br />
-                        <input type="checkbox" name="terms" value="yes" /> أوافق على شروط الاستخدام وسياسة الخصوصية
+                        <input type="checkbox" name="terms" value="yes" required /> أوافق على شروط الاستخدام وسياسة الخصوصية
                       </p>
                       <input class="send" type="submit" value="إنشاء الحساب" />
                     </td>
@@ -126,7 +126,7 @@
             <ol>
               <li>متابعة طلباتك وحالة الشحن.</li>
               <li>حفظ القطع المفضلة في قائمة الأمنيات.</li>
-              <li>خصم <b>١٠٪</b> على أول طلب.</li>
+              <li>خصم <b>١٠٪</b> على أول طلب بكود <b>FIRST10</b>.</li>
               <li>دعوات خاصة لعروض المجموعات الجديدة.</li>
             </ol>
             <img class="photo" src="../assets/images/products/pentagon-band/02.jpg" alt="دبلة ذهبية هندسية" />
@@ -172,5 +172,6 @@
       <hr />
       <p class="copy">© ٢٠٢٦ أوريل. جميع الحقوق محفوظة. &nbsp; | &nbsp; <a href="#top">للأعلى</a></p>
     </footer>
+    <script src="../include/js/script.js"></script>
   </body>
 </html>

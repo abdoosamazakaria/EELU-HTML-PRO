@@ -444,13 +444,18 @@ footer hr {
 
 /* خانات الفورم */
 .field {
-  width: 100%;
+  width: 88%;
   padding: 10px 14px;
   font-family: "Noto Kufi", Manrope, Tahoma, Arial, sans-serif;
   font-size: 14px;
   background-color: #ffffff;
   border: 1px solid #e3ddd4;
   border-radius: 12px;
+}
+
+/* الـselect بيحسب الـpadding جوه العرض، فمحتاج عرض أكبر */
+select.field {
+  width: 96%;
 }
 
 .field:focus {
@@ -536,4 +541,10 @@ a.link-gold:visited {
   padding: 12px;
   border-bottom: 1px solid #e3ddd4;
   text-align: center;
+}
+
+/* ===== اليوم والتحية في شريط الإعلان ===== */
+.announcement b {
+  color: #ffffff;
+  font-weight: normal;
 }
